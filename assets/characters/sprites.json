@@ -1,0 +1,296 @@
+{
+  "layla": {
+    "src": "assets/characters/layla.webp",
+    "cols": 3,
+    "rows": 2,
+    "cell": 512,
+    "anchor": [
+      256,
+      490
+    ],
+    "faces": "right",
+    "frames": [
+      {
+        "index": 0,
+        "name": "idle",
+        "rect": [
+          0,
+          0,
+          512,
+          512
+        ],
+        "anchor": [
+          256,
+          490
+        ]
+      },
+      {
+        "index": 1,
+        "name": "walkA",
+        "rect": [
+          512,
+          0,
+          512,
+          512
+        ],
+        "anchor": [
+          256,
+          490
+        ]
+      },
+      {
+        "index": 2,
+        "name": "walkB",
+        "rect": [
+          1024,
+          0,
+          512,
+          512
+        ],
+        "anchor": [
+          256,
+          490
+        ]
+      },
+      {
+        "index": 3,
+        "name": "sneak",
+        "rect": [
+          0,
+          512,
+          512,
+          512
+        ],
+        "anchor": [
+          256,
+          490
+        ]
+      },
+      {
+        "index": 4,
+        "name": "setup",
+        "rect": [
+          512,
+          512,
+          512,
+          512
+        ],
+        "anchor": [
+          256,
+          490
+        ]
+      },
+      {
+        "index": 5,
+        "name": "reaction",
+        "rect": [
+          1024,
+          512,
+          512,
+          512
+        ],
+        "anchor": [
+          256,
+          490
+        ]
+      }
+    ],
+    "generated_source": "exec-6a44e7df-df5d-4ade-ae14-8babd6030e02.png"
+  },
+  "layali": {
+    "src": "assets/characters/layali.webp",
+    "cols": 3,
+    "rows": 2,
+    "cell": 512,
+    "anchor": [
+      256,
+      490
+    ],
+    "faces": "right",
+    "frames": [
+      {
+        "index": 0,
+        "name": "idle",
+        "rect": [
+          0,
+          0,
+          512,
+          512
+        ],
+        "anchor": [
+          256,
+          490
+        ]
+      },
+      {
+        "index": 1,
+        "name": "walkA",
+        "rect": [
+          512,
+          0,
+          512,
+          512
+        ],
+        "anchor": [
+          256,
+          490
+        ]
+      },
+      {
+        "index": 2,
+        "name": "walkB",
+        "rect": [
+          1024,
+          0,
+          512,
+          512
+        ],
+        "anchor": [
+          256,
+          490
+        ]
+      },
+      {
+        "index": 3,
+        "name": "sneak",
+        "rect": [
+          0,
+          512,
+          512,
+          512
+        ],
+        "anchor": [
+          256,
+          490
+        ]
+      },
+      {
+        "index": 4,
+        "name": "setup",
+        "rect": [
+          512,
+          512,
+          512,
+          512
+        ],
+        "anchor": [
+          256,
+          490
+        ]
+      },
+      {
+        "index": 5,
+        "name": "reaction",
+        "rect": [
+          1024,
+          512,
+          512,
+          512
+        ],
+        "anchor": [
+          256,
+          490
+        ]
+      }
+    ],
+    "generated_source": "exec-687d4c6e-9d99-4a62-8b5d-01180cc36a2e.png"
+  },
+  "mama": {
+    "src": "assets/characters/mama.webp",
+    "cols": 3,
+    "rows": 2,
+    "cell": 512,
+    "anchor": [
+      256,
+      490
+    ],
+    "faces": "right",
+    "frames": [
+      {
+        "index": 0,
+        "name": "idle",
+        "rect": [
+          0,
+          0,
+          512,
+          512
+        ],
+        "anchor": [
+          256,
+          490
+        ]
+      },
+      {
+        "index": 1,
+        "name": "walkA",
+        "rect": [
+          512,
+          0,
+          512,
+          512
+        ],
+        "anchor": [
+          256,
+          490
+        ]
+      },
+      {
+        "index": 2,
+        "name": "walkB",
+        "rect": [
+          1024,
+          0,
+          512,
+          512
+        ],
+        "anchor": [
+          256,
+          490
+        ]
+      },
+      {
+        "index": 3,
+        "name": "sneak",
+        "rect": [
+          0,
+          512,
+          512,
+          512
+        ],
+        "anchor": [
+          256,
+          490
+        ]
+      },
+      {
+        "index": 4,
+        "name": "setup",
+        "rect": [
+          512,
+          512,
+          512,
+          512
+        ],
+        "anchor": [
+          256,
+          490
+        ]
+      },
+      {
+        "index": 5,
+        "name": "reaction",
+        "rect": [
+          1024,
+          512,
+          512,
+          512
+        ],
+        "anchor": [
+          256,
+          490
+        ]
+      }
+    ],
+    "generated_source": "exec-a7f2fd24-9ef7-4a87-9502-f860739cfa1d.png"
+  }
+}
